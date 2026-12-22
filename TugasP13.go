@@ -20,6 +20,7 @@ func kelvin(c float64) float64 {
 
 func main() {
 	var suhu float64
+	fmt.Println("Siti Nurul Qomariyah")
 	fmt.Print("Masukkan suhu dalam Celcius: ")
 	fmt.Scan(&suhu)
 	fmt.Println("Berapa suhu dalam F:", farenheit(suhu))
